@@ -88,7 +88,7 @@ python HMI-Lidar.py
 
 ## 👤 Créditos y Afiliaciones
 
-* **Autor:** Ing. Maximiliano David Demasi ([GitHub](https://github.com/Maximilianodemasi))
+* **Autor:** Maximiliano David Demasi ([GitHub](https://github.com/Maximilianodemasi))
 * **Director de Tesis:** Ing. Víctor Perri (UNQ)
 * **Codirectores:** Ing. Sebastián Papandrea (SMN) e Ing. Federico Verstraeten Portomeñe (SMN / FIUBA)
 * **Institución Académica:** Universidad Nacional de Quilmes (UNQ) – Ingeniería en Automatización y Control Industrial
